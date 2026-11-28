@@ -1,8 +1,8 @@
 # NAME: 阿涛Atao的「Proxy」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Clash
-# UPDATED: 2026.11.27 12:14:29
-# TOTAL: 24394
+# UPDATED: 2026.11.29 00:46:53
+# TOTAL: 24392
 
 payload:
   # ======= 手动维护规则 ========
@@ -159,7 +159,6 @@ payload:
   - 'DOMAIN,assets.lemonsqueezy.com'
   - 'DOMAIN,assets.mailgun.com'
   - 'DOMAIN,assets.maxon.net'
-  - 'DOMAIN,assets.mcp.corespeed.io'
   - 'DOMAIN,assets.media-platform.com'
   - 'DOMAIN,assets.monei.com'
   - 'DOMAIN,assets.monetizationos.com'
@@ -329,6 +328,7 @@ payload:
   - 'DOMAIN,cdn-node.diskpart.com'
   - 'DOMAIN,cdn-public-apis.moonlock.com'
   - 'DOMAIN,cdn-public.sociabble.com'
+  - 'DOMAIN,cdn-resize-prod-com.500px.cloud'
   - 'DOMAIN,cdn-seo.airdroid.com'
   - 'DOMAIN,cdn-service.jp.sumologic.com'
   - 'DOMAIN,cdn-share-sprites.flaticon.com'
@@ -558,6 +558,7 @@ payload:
   - 'DOMAIN,cdn.privacy.com'
   - 'DOMAIN,cdn.promo.capcomusa.com'
   - 'DOMAIN,cdn.promotekit.com'
+  - 'DOMAIN,cdn.protect.clerk.com'
   - 'DOMAIN,cdn.quadpay.com'
   - 'DOMAIN,cdn.quickemailverification.com'
   - 'DOMAIN,cdn.rauno.me'
@@ -1435,8 +1436,6 @@ payload:
   - 'DOMAIN,r2.1hanime.com'
   - 'DOMAIN,r2.dejavu.moe'
   - 'DOMAIN,r2.gear4music.com'
-  - 'DOMAIN,r2cdn.c7d.dev'
-  - 'DOMAIN,r2cdn.corespeed.io'
   - 'DOMAIN,r2cdn.myshopline.com'
   - 'DOMAIN,rapid-cdn.yottaa.com'
   - 'DOMAIN,rawmarkdown.cloudflareaccess.org'
@@ -1517,7 +1516,6 @@ payload:
   - 'DOMAIN,s8.maxstream.org'
   - 'DOMAIN,sandpack-cdn-staging.blazingly.io'
   - 'DOMAIN,sbl.onfastspring.com'
-  - 'DOMAIN,scdn.clerk.com'
   - 'DOMAIN,schema-cf.bc0a.com'
   - 'DOMAIN,screenshot.domains'
   - 'DOMAIN,screenshots.debian.net'
@@ -1545,7 +1543,6 @@ payload:
   - 'DOMAIN,seccdn.libravatar.org'
   - 'DOMAIN,secure-res.craft.do'
   - 'DOMAIN,secure.beer7live.com'
-  - 'DOMAIN,segapi.clerk.com'
   - 'DOMAIN,self.events.data.microsoft.com'
   - 'DOMAIN,sentry.ainopara.com'
   - 'DOMAIN,seo-wp.airdroid.com'
@@ -1559,7 +1556,6 @@ payload:
   - 'DOMAIN,share.chessbase.com'
   - 'DOMAIN,shell.cdn.office.net'
   - 'DOMAIN,shields.rbtlog.dev'
-  - 'DOMAIN,showcase.abovemarket.com'
   - 'DOMAIN,sig.grumpybumpers.com'
   - 'DOMAIN,sigma9.scpwikicn.com'
   - 'DOMAIN,signal.cdnbye.com'
@@ -1580,7 +1576,6 @@ payload:
   - 'DOMAIN,sp.nba.com'
   - 'DOMAIN,sp.streamlabs.com'
   - 'DOMAIN,spcdn.incartupsell.com'
-  - 'DOMAIN,spotlightimage.biggo.com'
   - 'DOMAIN,st-eu.dynamicyield.com'
   - 'DOMAIN,st.dynamicyield.com'
   - 'DOMAIN,st.prntscr.com'
@@ -2865,6 +2860,7 @@ payload:
   - 'DOMAIN-SUFFIX,ai.dev'
   - 'DOMAIN-SUFFIX,ai7995.site'
   - 'DOMAIN-SUFFIX,aicoin.com'
+  - 'DOMAIN-SUFFIX,aicu.cc'
   - 'DOMAIN-SUFFIX,aihub.top'
   - 'DOMAIN-SUFFIX,aimei133.com'
   - 'DOMAIN-SUFFIX,aimoon.com'
@@ -7267,6 +7263,7 @@ payload:
   - 'DOMAIN-SUFFIX,dandanplay.net'
   - 'DOMAIN-SUFFIX,dandanzan.cc'
   - 'DOMAIN-SUFFIX,danke4china.net'
+  - 'DOMAIN-SUFFIX,danmakus.com'
   - 'DOMAIN-SUFFIX,danmarkbeatsbydrdre.com'
   - 'DOMAIN-SUFFIX,dansmovies.com'
   - 'DOMAIN-SUFFIX,danwei.org'
@@ -19784,6 +19781,7 @@ payload:
   - 'DOMAIN-SUFFIX,soylent.com'
   - 'DOMAIN-SUFFIX,sp.cool'
   - 'DOMAIN-SUFFIX,spacebattles.com'
+  - 'DOMAIN-SUFFIX,spacedesk.net'
   - 'DOMAIN-SUFFIX,spaceexplored.com'
   - 'DOMAIN-SUFFIX,spacemail.com'
   - 'DOMAIN-SUFFIX,spaceship-cdn.com'

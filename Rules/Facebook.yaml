@@ -1,7 +1,7 @@
 # NAME: 阿涛Atao的「Facebook」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Clash
-# UPDATED: 2026.11.27 12:14:29
+# UPDATED: 2026.11.29 00:46:53
 # TOTAL: 21
 
 payload:
@@ -20,10 +20,10 @@ payload:
   - <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
   - <meta name="apple-mobile-web-app-title" content="MagicRule" />
   - <title>MagicRule</title>
-  - <script type="module" crossorigin src="./assets/index-BEz3GdPL.js"></script>
-  - <link rel="stylesheet" crossorigin href="./assets/index-DMKOXNUI.css">
+  - <script type="module" crossorigin src="./assets/index-Cu0XDpjW.js"></script>
+  - <link rel="stylesheet" crossorigin href="./assets/index-rdaOOD7t.css">
   - </head>
   - <body>
   - <div id="app"></div>
-  - </body>
+  - <!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8cba9a5b40c54efa850bf3427a606efd"}'></script><!-- Cloudflare Pages Analytics --></body>
   - </html>

@@ -1,11 +1,12 @@
 # NAME: 阿涛Atao的「Microsoft」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Clash
-# UPDATED: 2026.11.27 12:14:29
-# TOTAL: 850
+# UPDATED: 2026.11.29 00:46:53
+# TOTAL: 851
 
 payload:
   # ======= 上游同步规则 ========
+  - 'DOMAIN,aurora-customization-usw2.lithium.com'
   - 'DOMAIN,az764295.vo.msecnd.net'
   - 'DOMAIN,azure.microsoft.com'
   - 'DOMAIN,azuremarketplace.microsoft.com'

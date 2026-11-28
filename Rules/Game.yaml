@@ -1,8 +1,8 @@
 # NAME: 阿涛Atao的「Game」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Clash
-# UPDATED: 2026.11.27 12:14:29
-# TOTAL: 883
+# UPDATED: 2026.11.29 00:46:53
+# TOTAL: 884
 
 payload:
   # ======= 上游同步规则 ========
@@ -290,6 +290,7 @@ payload:
   - 'DOMAIN-SUFFIX,faceit-cdn.net'
   - 'DOMAIN-SUFFIX,faceit.com'
   - 'DOMAIN-SUFFIX,fanatical.com'
+  - 'DOMAIN-SUFFIX,fce.gg'
   - 'DOMAIN-SUFFIX,ficgs.com'
   - 'DOMAIN-SUFFIX,fifastreet.com'
   - 'DOMAIN-SUFFIX,fifastreet3.com'

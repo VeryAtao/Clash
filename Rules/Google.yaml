@@ -1,8 +1,8 @@
 # NAME: 阿涛Atao的「Google」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Clash
-# UPDATED: 2026.11.27 12:14:29
-# TOTAL: 1147
+# UPDATED: 2026.11.29 00:46:53
+# TOTAL: 1148
 
 payload:
   # ======= 上游同步规则 ========
@@ -522,6 +522,7 @@ payload:
   - 'DOMAIN-SUFFIX,gemini.google'
   - 'DOMAIN-SUFFIX,gemini.google.com'
   - 'DOMAIN-SUFFIX,gemini.gstatic.com'
+  - 'DOMAIN-SUFFIX,gemma.ai'
   - 'DOMAIN-SUFFIX,generativeai.google'
   - 'DOMAIN-SUFFIX,generativelanguage.googleapis.com'
   - 'DOMAIN-SUFFIX,gerritcodereview.com'
