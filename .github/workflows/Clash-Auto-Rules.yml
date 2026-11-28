@@ -1,6 +1,7 @@
+
 # 阿涛Atao的「Clash」上游同步规则
-# 版本：2.2
-# 日期：2026.11.25
+# 版本：2.3
+# 日期：2026.11.29
 # 作者：https://github.com/VeryAtao/Clash
 
 name: Auto-Clash-Rules
@@ -28,7 +29,67 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      # 步骤 2：下载、合并、去重及生成规则
+      # 步骤 2：安装并启动 Shadowsocks 客户端
+      - name: Setup Shadowsocks Proxy
+        shell: bash
+        env:
+          SS_SERVER: ${{ secrets.SS_SERVER }}
+          SS_PORT: ${{ secrets.SS_PORT }}
+          SS_PASSWORD: ${{ secrets.SS_PASSWORD }}
+          SS_METHOD: ${{ secrets.SS_METHOD }}
+        run: |
+          set -Eeuo pipefail
+
+          # 检查 Secrets 是否完整
+          for name in SS_SERVER SS_PORT SS_PASSWORD SS_METHOD; do
+            if [[ -z "${!name:-}" ]]; then
+              echo "::error::GitHub Secret $name 未配置"
+              exit 1
+            fi
+          done
+
+          # 安装 Shadowsocks-libev
+          sudo apt-get update
+          sudo apt-get install -y shadowsocks-libev
+
+          # 启动本地 SOCKS5 代理
+          sudo ss-local \
+            -s "$SS_SERVER" \
+            -p "$SS_PORT" \
+            -k "$SS_PASSWORD" \
+            -m "$SS_METHOD" \
+            -b 127.0.0.1 \
+            -l 1080 \
+            > /tmp/ss-local.log 2>&1 &
+
+          echo $! > /tmp/ss-local.pid
+
+          # 等待代理启动并测试 MagicRule 连通性
+          for i in $(seq 1 15); do
+            if ! kill -0 "$(cat /tmp/ss-local.pid)" 2>/dev/null; then
+              echo "::error::Shadowsocks 客户端启动失败"
+              cat /tmp/ss-local.log
+              exit 1
+            fi
+
+            if curl -sS \
+              --proxy socks5h://127.0.0.1:1080 \
+              --connect-timeout 5 \
+              --max-time 20 \
+              -o /dev/null \
+              https://magicrule.pages.dev/; then
+              echo "Shadowsocks SOCKS5 代理连接成功"
+              exit 0
+            fi
+
+            sleep 2
+          done
+
+          echo "::error::无法通过 Shadowsocks 访问 MagicRule"
+          cat /tmp/ss-local.log
+          exit 1
+
+      # 步骤 3：下载、合并、去重及生成规则
       - name: Download, Merge and Filter Rules
         shell: bash
         run: |
@@ -39,6 +100,53 @@ jobs:
           UPDATE_TIME=$(TZ="Asia/Shanghai" date +"%Y.%m.%d %H:%M:%S")
           WORK_DIR=$(mktemp -d)
           trap 'rm -rf "$WORK_DIR"' EXIT
+
+          # ==========================================
+          # 通用下载函数
+          # MagicRule 域名走 Shadowsocks 代理
+          # 其他规则源保持直连
+          # ==========================================
+          download_file() {
+            local source_url="$1"
+            local output_file="$2"
+            local curl_exit=0
+
+            local -a curl_args=(
+              -fsSL
+              --retry 3
+              --retry-delay 2
+              --connect-timeout 15
+              --max-time 120
+            )
+
+            echo "请求地址：$source_url"
+
+            case "$source_url" in
+              https://magicrule.pages.dev/*|https://rule2-ze9.pages.dev/*)
+                echo "下载方式：Shadowsocks SOCKS5 代理"
+                curl_args+=(--proxy socks5h://127.0.0.1:1080)
+                ;;
+              *)
+                echo "下载方式：直连"
+                ;;
+            esac
+
+            if ! curl "${curl_args[@]}" "$source_url" -o "$output_file"; then
+              echo "::error::上游规则下载失败：$source_url"
+              rm -f "$output_file"
+              return 1
+            fi
+
+            if [[ ! -s "$output_file" ]]; then
+              echo "::error::上游返回空文件：$source_url"
+              rm -f "$output_file"
+              return 1
+            fi
+
+            echo "下载成功：$source_url"
+            echo "文件大小：$(wc -c < "$output_file") bytes"
+            return 0
+          }
 
           # ==========================================
           # 一、手动规则清洗函数
@@ -178,6 +286,11 @@ jobs:
             : > "$temp_body"
             : > "$temp_manual"
 
+            echo ""
+            echo "======================================"
+            echo "开始处理：$target_name"
+            echo "规则名称：$display_name"
+
             # A. 读取手动维护规则
             if [ -f "$manual_file" ]; then
               normalize_manual_rules "$manual_file" > "$temp_manual"
@@ -189,15 +302,8 @@ jobs:
             fi
 
             # B. 下载上游规则
-            if ! curl -fsSL \
-              --retry 3 \
-              --retry-delay 2 \
-              --connect-timeout 15 \
-              --max-time 120 \
-              "$source_url" \
-              -o "$temp_download"; then
-
-              echo "::error::上游规则下载失败：$source_url"
+            if ! download_file "$source_url" "$temp_download"; then
+              echo "::error::规则处理失败：$target_name"
               return 1
             fi
 
@@ -283,7 +389,10 @@ jobs:
             "https://ruleset.skk.moe/Clash/non_ip/ai.txt" \
             "AIGC.yaml" "阿涛Atao的「AIGC」规则"
 
-          # MagicRule
+          # ==========================================
+          # MagicRule 规则
+          # ==========================================
+
           process_rule \
             "https://magicrule.pages.dev/data/_shared/artifacts/GoogleFCM_classical_781159f701cc3dbb.yaml" \
             "GoogleFCM.yaml" "阿涛Atao的「GoogleFCM」规则"
@@ -408,14 +517,11 @@ jobs:
             name="${sub%%|*}"
             url="${sub#*|}"
 
-            if ! curl -fsSL \
-              --retry 3 \
-              --retry-delay 2 \
-              --connect-timeout 15 \
-              --max-time 120 \
-              "$url" \
-              -o "$proxy_download"; then
+            echo ""
+            echo "======================================"
+            echo "Proxy 聚合来源：$name"
 
+            if ! download_file "$url" "$proxy_download"; then
               echo "::error::Proxy 上游下载失败：$url"
               exit 1
             fi
@@ -478,9 +584,12 @@ jobs:
 
           echo "Proxy 规则处理完成，共 $proxy_count 条规则"
 
-      # 步骤 3：Git 提交与推送
+      # 步骤 4：Git 提交与推送
       - name: Commit and Push Changes
+        shell: bash
         run: |
+          set -Eeuo pipefail
+
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
 
