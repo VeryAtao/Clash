@@ -394,43 +394,35 @@ jobs:
           # ==========================================
 
           process_rule \
-            "https://magicrule.pages.dev/data/_shared/artifacts/GoogleFCM_classical_781159f701cc3dbb.yaml" \
+            "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GoogleFCM/GoogleFCM.list" \
             "GoogleFCM.yaml" "阿涛Atao的「GoogleFCM」规则"
 
           process_rule \
-            "https://rule2-ze9.pages.dev/data/_shared/artifacts/Apple_APNs_classical_2e90bebf36120c7f.yaml" \
+            "https://raw.githubusercontent.com/QuixoticHeart/rule-set/refs/heads/ruleset/loon/apns.list" \
             "AppleAPNs.yaml" "阿涛Atao的「AppleAPNs」规则"
 
           process_rule \
-            "https://magicrule.pages.dev/data/_shared/artifacts/GitHub_classical_66f5a463ca33f147.yaml" \
-            "GitHub.yaml" "阿涛Atao的「GitHub」规则"
-
-          process_rule \
-            "https://magicrule.pages.dev/data/_shared/artifacts/Apple_classical_0fa29647e779e764.yaml" \
+            "https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Clash/Apple.yaml" \
             "Apple.yaml" "阿涛Atao的「Apple」规则"
 
           process_rule \
-            "https://magicrule.pages.dev/data/_shared/artifacts/Google_classical_fe2edb12daf1b32f.yaml" \
+            "https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Clash/Google.yaml" \
             "Google.yaml" "阿涛Atao的「Google」规则"
 
           process_rule \
-            "https://magicrule.pages.dev/data/_shared/artifacts/Instagram_classical_8f2bea3580d2acf2.yaml" \
-            "Instagram.yaml" "阿涛Atao的「Instagram」规则"
-
-          process_rule \
-            "https://magicrule.pages.dev/data/_shared/artifacts/Facebook_classical_041e2b1a05aace8f.yaml" \
+            "https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Clash/Facebook.yaml" \
             "Facebook.yaml" "阿涛Atao的「Facebook」规则"
 
           process_rule \
-            "https://magicrule.pages.dev/data/_shared/artifacts/Microsoft_classical_e67099aa280f921f.yaml" \
+            "https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Clash/Microsoft.yaml" \
             "Microsoft.yaml" "阿涛Atao的「Microsoft」规则"
 
           process_rule \
-            "https://magicrule.pages.dev/data/_shared/artifacts/YouTube_classical_59b6d0fe3b15c19e.yaml" \
+            "https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Clash/YouTube.yaml" \
             "YouTube.yaml" "阿涛Atao的「YouTube」规则"
 
           process_rule \
-            "https://magicrule.pages.dev/data/_shared/artifacts/Netflix_classical_c2f68b0a92395ef4.yaml" \
+            "https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Clash/Netflix.yaml" \
             "Netflix.yaml" "阿涛Atao的「Netflix」规则"
 
           process_rule \
@@ -438,44 +430,40 @@ jobs:
             "Disney.yaml" "阿涛Atao的「Disney」规则"
 
           process_rule \
-            "https://magicrule.pages.dev/data/_shared/artifacts/Spotify_classical_822ce41d873a2ee4.yaml" \
+            "https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Clash/Spotify.yaml" \
             "Spotify.yaml" "阿涛Atao的「Spotify」规则"
 
           process_rule \
-            "https://magicrule.pages.dev/data/_shared/artifacts/TikTok_classical_c510421d706b99d3.yaml" \
+            "https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Clash/TikTok.yaml" \
             "TikTok.yaml" "阿涛Atao的「TikTok」规则"
 
           process_rule \
-            "https://magicrule.pages.dev/data/_shared/artifacts/BiliBili_classical_e094628621c39bfc.yaml" \
+            "https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Clash/BiliBili.yaml" \
             "BiliBili.yaml" "阿涛Atao的「BiliBili」规则"
 
           process_rule \
-            "https://magicrule.pages.dev/data/_shared/artifacts/ChinaMedia_classical_5eda3320a55c6422.yaml" \
+            "https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Clash/ChinaMedia.yaml" \
             "ChinaMedia.yaml" "阿涛Atao的「ChinaMedia」规则"
 
           process_rule \
-            "https://magicrule.pages.dev/data/_shared/artifacts/Twitter_classical_d405159ccf6c8682.yaml" \
+            "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Twitter/Twitter.list" \
             "Twitter.yaml" "阿涛Atao的「Twitter」规则"
 
           process_rule \
-            "https://magicrule.pages.dev/data/_shared/artifacts/GlobalMedia_classical_f0880cec2c24ebd6.yaml" \
+            "https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Clash/GlobalMedia.yaml" \
             "GlobalMedia.yaml" "阿涛Atao的「GlobalMedia」规则"
 
           process_rule \
-            "https://magicrule.pages.dev/data/_shared/artifacts/PayPal_classical_3d035a8c84b7c305.yaml" \
+            "https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Clash/PayPal.yaml" \
             "PayPal.yaml" "阿涛Atao的「PayPal」规则"
 
           process_rule \
-            "https://magicrule.pages.dev/data/_shared/artifacts/Whatsapp_classical_cd2dafda3f58a9b4.yaml" \
+            "https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Clash/WhatsApp.yaml" \
             "Whatsapp.yaml" "阿涛Atao的「Whatsapp」规则"
 
           process_rule \
             "https://magicrule.pages.dev/data/_shared/artifacts/Lan_classical_24817c9e646b9514.yaml" \
             "LAN.yaml" "阿涛Atao的「LAN」规则"
-
-          process_rule \
-            "https://magicrule.pages.dev/data/_shared/artifacts/GlobalGame_classical_f8d067b0c35d9641.yaml" \
-            "Game.yaml" "阿涛Atao的「Game」规则"
 
           # ==========================================
           # 七、Proxy 聚合规则
