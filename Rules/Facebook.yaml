@@ -1,29 +1,29 @@
 # NAME: 阿涛Atao的「Facebook」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Clash
-# UPDATED: 2026.11.29 00:46:53
+# UPDATED: 2026.11.29 22:17:36
 # TOTAL: 21
 
 payload:
   # ======= 上游同步规则 ========
-  - <!doctype html>
-  - <html lang="zh-CN">
-  - <head>
-  - <meta charset="UTF-8" />
-  - <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-  - <meta name="robots" content="index, follow" />
-  - <meta name="apple-mobile-web-app-capable" content="yes" />
-  - <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  - <meta name="mobile-web-app-capable" content="yes" />
-  - <meta name="theme-color" content="#fdf6ea" />
-  - <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-  - <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
-  - <meta name="apple-mobile-web-app-title" content="MagicRule" />
-  - <title>MagicRule</title>
-  - <script type="module" crossorigin src="./assets/index-Cu0XDpjW.js"></script>
-  - <link rel="stylesheet" crossorigin href="./assets/index-rdaOOD7t.css">
-  - </head>
-  - <body>
-  - <div id="app"></div>
-  - <!-- Cloudflare Pages Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8cba9a5b40c54efa850bf3427a606efd"}'></script><!-- Cloudflare Pages Analytics --></body>
-  - </html>
+  - DOMAIN-SUFFIX,facebook.com
+  - DOMAIN-SUFFIX,fb.com
+  - DOMAIN-SUFFIX,fb.me
+  - DOMAIN-SUFFIX,fbcdn.com
+  - DOMAIN-SUFFIX,fbcdn.net
+  - DOMAIN-KEYWORD,facebook
+  - DOMAIN-KEYWORD,fbcdn
+  - IP-CIDR,103.4.96.0/22,no-resolve
+  - IP-CIDR,129.134.0.0/17,no-resolve
+  - IP-CIDR,157.240.0.0/17,no-resolve
+  - IP-CIDR,173.252.64.0/18,no-resolve
+  - IP-CIDR,179.60.192.0/22,no-resolve
+  - IP-CIDR,185.60.216.0/22,no-resolve
+  - IP-CIDR,204.15.20.0/22,no-resolve
+  - IP-CIDR,31.13.24.0/21,no-resolve
+  - IP-CIDR,31.13.64.0/18,no-resolve
+  - IP-CIDR,45.64.40.0/22,no-resolve
+  - IP-CIDR,66.220.144.0/20,no-resolve
+  - IP-CIDR,69.171.224.0/19,no-resolve
+  - IP-CIDR,69.63.176.0/20,no-resolve
+  - IP-CIDR,74.119.76.0/22,no-resolve
