@@ -1,8 +1,8 @@
 # NAME: 阿涛Atao的「AIGC」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Clash
-# UPDATED: 2026.11.30 11:27:01
-# TOTAL: 359
+# UPDATED: 2026.12.01 18:55:08
+# TOTAL: 360
 
 payload:
   # ======= 手动维护规则 ========
@@ -366,5 +366,6 @@ payload:
   - IP-CIDR6,2604:F20::/32,no-resolve
   - IP-CIDR6,2607:6BC0::/32,no-resolve
   # ======= 上游同步规则 ========
+  - DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - DOMAIN-KEYWORD,openai
   - DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com

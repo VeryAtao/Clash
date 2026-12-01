@@ -1,7 +1,7 @@
 # NAME: 阿涛Atao的「Proxy」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Clash
-# UPDATED: 2026.11.30 11:27:01
+# UPDATED: 2026.12.01 18:55:08
 # TOTAL: 24392
 
 payload:
@@ -21,7 +21,7 @@ payload:
   # BetterDisplay
   - DOMAIN-SUFFIX,betterdisplay.pro
   # ======= Telegram ========
-  - DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+  - DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - DOMAIN-SUFFIX,t.me
   - DOMAIN-SUFFIX,tx.me
   - DOMAIN-SUFFIX,tg.dev
@@ -19617,6 +19617,7 @@ payload:
   - 'DOMAIN-SUFFIX,sneakme.net'
   - 'DOMAIN-SUFFIX,snjulebu.com'
   - 'DOMAIN-SUFFIX,snk-corp.info'
+  - 'DOMAIN-SUFFIX,snkesports.com'
   - 'DOMAIN-SUFFIX,snkplaymore.info'
   - 'DOMAIN-SUFFIX,snmc.io'
   - 'DOMAIN-SUFFIX,snow.me'
@@ -20573,7 +20574,6 @@ payload:
   - 'DOMAIN-SUFFIX,tenor.com'
   - 'DOMAIN-SUFFIX,tensorflow.org'
   - 'DOMAIN-SUFFIX,tenzinpalmo.com'
-  - 'DOMAIN-SUFFIX,teo-rum.com'
   - 'DOMAIN-SUFFIX,terabox.com'
   - 'DOMAIN-SUFFIX,terabox1024.com'
   - 'DOMAIN-SUFFIX,teraboxcdn.com'
