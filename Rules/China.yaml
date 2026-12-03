@@ -1,11 +1,13 @@
 # NAME: 阿涛Atao的「China」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Clash
-# UPDATED: 2026.12.03 22:30:37
-# TOTAL: 110272
+# UPDATED: 2026.12.04 05:33:30
+# TOTAL: 110273
 
 payload:
   # ======= 手动维护规则 ========
+  # 阿涛Atao的博客
+  - DOMAIN-SUFFIX,veryatao.com
   # 沉浸式翻译
   - DOMAIN-SUFFIX,immersivetranslate.com
   # 小佩宠物
