@@ -462,7 +462,7 @@ jobs:
             "Whatsapp.yaml" "阿涛Atao的「Whatsapp」规则"
 
           process_rule \
-            "https://magicrule.pages.dev/data/_shared/artifacts/Lan_classical_24817c9e646b9514.yaml" \
+            "https://ruleset.skk.moe/Clash/ip/lan.txt" \
             "LAN.yaml" "阿涛Atao的「LAN」规则"
 
           # ==========================================
@@ -498,7 +498,7 @@ jobs:
           # B. Proxy 上游规则源
           PROXY_SUBS=(
             "Telegram|https://ruleset.skk.moe/Clash/non_ip/telegram.txt"
-            "Proxy|https://magicrule.pages.dev/data/_shared/artifacts/Global_classical_84d7c926159da35f.yaml"
+            "Proxy|https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/proxy.txt"
           )
 
           for sub in "${PROXY_SUBS[@]}"; do
