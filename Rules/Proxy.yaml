@@ -1,8 +1,8 @@
 # NAME: 阿涛Atao的「Proxy」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Clash
-# UPDATED: 2026.12.04 05:33:30
-# TOTAL: 27300
+# UPDATED: 2026.12.04 19:03:33
+# TOTAL: 27301
 
 payload:
   # ======= 手动维护规则 ========
@@ -18805,6 +18805,7 @@ payload:
   - DOMAIN-SUFFIX,paywb.com
   - DOMAIN-SUFFIX,paywb.ru
   - DOMAIN-SUFFIX,payypal.com
+  - DOMAIN-SUFFIX,payzonaecom.com
   - DOMAIN-SUFFIX,pbabes.com
   - DOMAIN-SUFFIX,pbjar1205.pro
   - DOMAIN-SUFFIX,pbs.org
