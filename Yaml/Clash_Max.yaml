@@ -134,7 +134,7 @@ proxy-groups:
   - {name: PayPal, type: select, proxies: [Proxy, 🇭🇰 香港节点,🇨🇳 台湾节点, 🇺🇸 美国节点, 🇯🇵 日本节点, 🇰🇷 韩国节点, 🇸🇬 新加坡节点], icon: 'https://raw.githubusercontent.com/VeryAtao/Suger/refs/heads/main/Conf/icon/PayPal.png'}
   - {name: 电报消息, type: select, proxies: [Proxy, 🇭🇰 香港节点,🇨🇳 台湾节点, 🇺🇸 美国节点, 🇯🇵 日本节点, 🇰🇷 韩国节点, 🇸🇬 新加坡节点], icon: 'https://raw.githubusercontent.com/VeryAtao/Suger/refs/heads/main/Conf/icon/Telegram.png'}
   - {name: X(Twitter), type: select, proxies: [Proxy, 🇭🇰 香港节点,🇨🇳 台湾节点, 🇺🇸 美国节点, 🇯🇵 日本节点, 🇰🇷 韩国节点, 🇸🇬 新加坡节点], icon: 'https://raw.githubusercontent.com/VeryAtao/Suger/refs/heads/main/Conf/icon/twitter.png'}
-  - {name: iCloud, type: select, proxies: [Proxy, 🇭🇰 香港节点,🇨🇳 台湾节点, 🇺🇸 美国节点, 🇯🇵 日本节点, 🇰🇷 韩国节点, 🇸🇬 新加坡节点], icon: 'https://raw.githubusercontent.com/VeryAtao/Suger/refs/heads/main/Conf/icon/iCloud.png'}
+  - {name: iCloud, type: select, proxies: [DIRECT, Proxy, 🇭🇰 香港节点,🇨🇳 台湾节点, 🇺🇸 美国节点, 🇯🇵 日本节点, 🇰🇷 韩国节点, 🇸🇬 新加坡节点], icon: 'https://raw.githubusercontent.com/VeryAtao/Suger/refs/heads/main/Conf/icon/iCloud.png'}
   - {name: Netflix, type: select, proxies: [Proxy, 🇭🇰 香港节点,🇨🇳 台湾节点, 🇺🇸 美国节点, 🇯🇵 日本节点, 🇰🇷 韩国节点, 🇸🇬 新加坡节点], icon: 'https://raw.githubusercontent.com/VeryAtao/Suger/refs/heads/main/Conf/icon/Netflix.png'}
   - {name: Disney+, type: select, proxies: [Proxy, 🇭🇰 香港节点,🇨🇳 台湾节点, 🇺🇸 美国节点, 🇯🇵 日本节点, 🇰🇷 韩国节点, 🇸🇬 新加坡节点], icon: 'https://raw.githubusercontent.com/VeryAtao/Suger/refs/heads/main/Conf/icon/Disney.png'}
   - {name: YouTube, type: select, proxies: [Proxy, 🇭🇰 香港节点,🇨🇳 台湾节点, 🇺🇸 美国节点, 🇯🇵 日本节点, 🇰🇷 韩国节点, 🇸🇬 新加坡节点], icon: 'https://raw.githubusercontent.com/VeryAtao/Suger/refs/heads/main/Conf/icon/YouTube.png'}
@@ -143,8 +143,8 @@ proxy-groups:
   - {name: BiliBili, type: select, proxies: [DIRECT, 🇭🇰 香港节点,🇨🇳 台湾节点], icon: 'https://raw.githubusercontent.com/VeryAtao/Suger/refs/heads/main/Conf/icon/icon/Bilibili.png'}
   - {name: GlobalMedia, type: select, proxies: [Proxy, 🇭🇰 香港节点,🇨🇳 台湾节点, 🇺🇸 美国节点, 🇯🇵 日本节点, 🇰🇷 韩国节点, 🇸🇬 新加坡节点], icon: 'https://raw.githubusercontent.com/VeryAtao/Suger/refs/heads/main/Conf/icon/GlobalMedia.png'}
   - {name: Microsoft, type: select, proxies: [DIRECT, Proxy, 🇭🇰 香港节点,🇨🇳 台湾节点, 🇺🇸 美国节点, 🇯🇵 日本节点, 🇰🇷 韩国节点, 🇸🇬 新加坡节点], icon: 'https://raw.githubusercontent.com/VeryAtao/Suger/refs/heads/main/Conf/icon/Windows.png'}
-  - {name: Game, type: select, proxies: [Proxy, 🇭🇰 香港节点,🇨🇳 台湾节点, 🇺🇸 美国节点, 🇯🇵 日本节点, 🇰🇷 韩国节点, 🇸🇬 新加坡节点], icon: 'https://raw.githubusercontent.com/VeryAtao/Suger/refs/heads/main/Conf/icon/Game.png'}
-  - {name: Apple推送, type: select, proxies: [Proxy, 🇭🇰 香港节点,🇨🇳 台湾节点, 🇺🇸 美国节点, 🇯🇵 日本节点, 🇰🇷 韩国节点, 🇸🇬 新加坡节点], icon: 'https://raw.githubusercontent.com/VeryAtao/Suger/refs/heads/main/Conf/icon/Apple_Arcade.png'}
+  - {name: Game, type: select, proxies: [Proxy, DIRECT, 🇭🇰 香港节点,🇨🇳 台湾节点, 🇺🇸 美国节点, 🇯🇵 日本节点, 🇰🇷 韩国节点, 🇸🇬 新加坡节点], icon: 'https://raw.githubusercontent.com/VeryAtao/Suger/refs/heads/main/Conf/icon/Game.png'}
+  - {name: Apple推送, type: fallback, proxies: [DIRECT, 🇭🇰 香港节点,🇨🇳 台湾节点], icon: 'https://raw.githubusercontent.com/VeryAtao/Suger/refs/heads/main/Conf/icon/Apple_Arcade.png'}
 
   - {name: 🇭🇰 香港节点, <<: *FallBack, filter: *FilterHK, icon: 'https://raw.githubusercontent.com/VeryAtao/Suger/refs/heads/main/Conf/icon/Country-Hong_Kong.png'}
   - {name: 🇨🇳 台湾节点, <<: *FallBack, filter: *FilterTW, icon: 'https://raw.githubusercontent.com/VeryAtao/Suger/refs/heads/main/Conf/icon/Country-China.png'}
