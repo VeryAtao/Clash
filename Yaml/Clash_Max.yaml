@@ -104,9 +104,9 @@ NodeParam: &NodeParam {type: http, interval: 86400, exclude-filter: '(?i)(剩余
 # 锚点 - 节点订阅
 proxy-providers: 
   我的节点:
-	  url: '机场的订阅地址'
-	  <<: *NodeParam
-	  path: './proxy_provider/Providers.yaml'
+    url: '机场的订阅地址'
+    <<: *NodeParam
+    path: './proxy_provider/Providers.yaml'
 
 # 锚点 - 节点筛选组
 FilterHK: &FilterHK '(?i)🇭🇰|香港|\b(HK|HKG|Hong\s?Kong)\b'

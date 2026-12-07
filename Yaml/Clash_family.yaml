@@ -104,17 +104,17 @@ NodeParam: &NodeParam {type: http, interval: 86400, exclude-filter: '(?i)(剩余
 # 锚点 - 节点订阅（订阅 A 优先，订阅 B 故障回退）
 proxy-providers:
   订阅 A:
-	  url: '机场 A 的订阅地址'
+    url: '机场 A 的订阅地址'
 	  <<: *NodeParam
 	  path: './proxy_provider/Sub_A.yaml'
 	  override:
 	    additional-prefix: '[A] '
 
   订阅 B:
-	 url: '机场 B 的订阅地址'
-	 <<: *NodeParam
-	 path: './proxy_provider/Sub_B.yaml'
-	 override:
+    url: '机场 B 的订阅地址'
+	  <<: *NodeParam
+	  path: './proxy_provider/Sub_B.yaml'
+	  override:
 	    additional-prefix: '[B] '
 
 # 锚点 - 节点筛选组
