@@ -44,19 +44,18 @@ sniffer:
   parse-pure-ip: true
   override-destination: true
   sniff:
-	HTTP:
-	  ports: [80, 8080-8880]
-	  override-destination: true
-	TLS:
-	  ports: [443, 8443]
-	QUIC:
-	  ports: [443, 8443]
+    HTTP:
+      ports: [80, 8080-8880]
+      override-destination: true
+    TLS:
+      ports: [443, 8443]
+    QUIC:
+      ports: [443, 8443]
   force-domain:
-	- +.v2ex.com
-
+    - +.v2ex.com
   skip-domain:
-	- 'Mijia Cloud'
-	- '+.push.apple.com'
+    - 'Mijia Cloud'
+    - '+.push.apple.com'
 
 tun:
   enable: true
@@ -110,7 +109,7 @@ proxy-providers:
 
 # 锚点 - 节点筛选组
 FilterHK: &FilterHK '(?i)🇭🇰|香港|\b(HK|HKG|Hong\s?Kong)\b'
-FilterHK: &FilterTW '(?i)🇨🇳|台湾|\b(TW|Tai)\b'
+FilterTW: &FilterTW '(?i)🇨🇳|台湾|\b(TW|Tai)\b'
 FilterUS: &FilterUS '(?i)🇺🇸|美国|波特兰|达拉斯|俄勒冈|凤凰城|费利蒙|硅谷|拉斯维加斯|洛杉矶|圣何塞|圣克拉拉|西雅图|芝加哥|\b(US|USA|United\s?States)\b'
 FilterJP: &FilterJP '(?i)🇯🇵|日本|川日|东京|大阪|泉日|埼玉|\b(JP|JPN|Japan|Tokyo|Osaka)\b'
 FilterKR: &FilterKR '(?i)🇰🇷|韩国|韓|首尔|\b(KR|KOR|Korea|Seoul)\b'
