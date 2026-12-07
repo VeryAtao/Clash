@@ -126,7 +126,7 @@ IPCIDR: &IPCIDR {type: http, behavior: ipcidr, interval: 86400, format: yaml, pr
 
 # 策略组
 proxy-groups: 
-  - {name: Proxy, type: select, proxies: [🇭🇰 香港节点,🇨🇳 台湾节点, 🇺🇸 美国节点, 🇯🇵 日本节点, 🇰🇷 韩国节点, 🇸🇬 新加坡节点], icon: 'https://raw.githubusercontent.com/VeryAtao/Suger/refs/heads/main/Conf/icon/Proxy.png'}
+- {name: Proxy, type: select, proxies: [🇭🇰 香港节点,🇨🇳 台湾节点, 🇺🇸 美国节点, 🇯🇵 日本节点, 🇰🇷 韩国节点, 🇸🇬 新加坡节点], icon: 'https://raw.githubusercontent.com/VeryAtao/Suger/refs/heads/main/Conf/icon/Proxy.png'}
   - {name: 苹果服务, type: select, proxies: [DIRECT, Proxy, 🇭🇰 香港节点,🇨🇳 台湾节点, 🇺🇸 美国节点, 🇯🇵 日本节点, 🇰🇷 韩国节点, 🇸🇬 新加坡节点], icon: 'https://raw.githubusercontent.com/VeryAtao/Suger/refs/heads/main/Conf/icon/Apple_Arcade.png'}
   - {name: AI智能助理, type: select, proxies: [Proxy, 🇭🇰 香港节点,🇨🇳 台湾节点, 🇺🇸 美国节点, 🇯🇵 日本节点, 🇰🇷 韩国节点, 🇸🇬 新加坡节点], icon: 'https://raw.githubusercontent.com/VeryAtao/Suger/refs/heads/main/Conf/icon/ChatGPT.png'}
   - {name: 谷歌服务, type: select, proxies: [Proxy, 🇭🇰 香港节点,🇨🇳 台湾节点, 🇺🇸 美国节点, 🇯🇵 日本节点, 🇰🇷 韩国节点, 🇸🇬 新加坡节点], icon: 'https://raw.githubusercontent.com/VeryAtao/Suger/refs/heads/main/Conf/icon/Google.png'}
@@ -157,118 +157,119 @@ proxy-groups:
 rule-providers:
 
   AI智能助理:
-	  <<: *RuleSet
-	  url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/AIGC.yaml'
-	  path: './RuleSet/AIGC.yaml'
-	
+    <<: *RuleSet
+    url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/AIGC.yaml'
+    path: './RuleSet/AIGC.yaml'
+  
   iCloud:
-	  <<: *RuleSet
-	  url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/iCloud.yaml'
-	  path: './RuleSet/iCloud.yaml'
-	
+    <<: *RuleSet
+    url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/iCloud.yaml'
+    path: './RuleSet/iCloud.yaml'
+  
   PayPal:
-	  <<: *RuleSet
-	  url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/PayPal.yaml'
-	  path: './RuleSet/PayPal.yaml' 
+    <<: *RuleSet
+    url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/PayPal.yaml'
+    path: './RuleSet/PayPal.yaml' 
+    
   X(Twitter):
-	  <<: *RuleSet
-	  url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/Twitter.yaml'
-	  path: './RuleSet/Twitter.yaml'
+    <<: *RuleSet
+    url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/Twitter.yaml'
+    path: './RuleSet/Twitter.yaml'
 
   GoogleFCM:
-	  <<: *RuleSet
-	  url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/GoogleFCM.yaml'
-	  path: './RuleSet/GoogleFCM.yaml'  
-	
+    <<: *RuleSet
+    url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/GoogleFCM.yaml'
+    path: './RuleSet/GoogleFCM.yaml'  
+  
   Google:
-	  <<: *RuleSet
-	  url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/Google.yaml'
-	  path: './RuleSet/Google.yaml' 
-	
+    <<: *RuleSet
+    url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/Google.yaml'
+    path: './RuleSet/Google.yaml' 
+  
   Apple推送:
-	  <<: *RuleSet
-	  url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/AppleAPNs.yaml'
-	  path: './RuleSet/AppleAPNs.yaml'
-	
+    <<: *RuleSet
+    url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/AppleAPNs.yaml'
+    path: './RuleSet/AppleAPNs.yaml'
+  
   苹果服务:
-	  <<: *RuleSet
-	  url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/Apple.yaml'
-	  path: './RuleSet/Apple.yaml'
+    <<: *RuleSet
+    url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/Apple.yaml'
+    path: './RuleSet/Apple.yaml'
 
   Microsoft:
-	  <<: *RuleSet
-	  url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/Microsoft.yaml'
-	  path: './RuleSet/Microsoft.yaml'
+    <<: *RuleSet
+    url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/Microsoft.yaml'
+    path: './RuleSet/Microsoft.yaml'
 
   电报消息:
-	  <<: *RuleSet
-	  url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/Telegram.yaml'
-	  path: './RuleSet/Telegram.yaml'
+    <<: *RuleSet
+    url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/Telegram.yaml'
+    path: './RuleSet/Telegram.yaml'
 
   Game:
-	  <<: *RuleSet
-	  url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/Game.yaml'
-	  path: './RuleSet/Game.yaml'
+    <<: *RuleSet
+    url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/Game.yaml'
+    path: './RuleSet/Game.yaml'
 
   YouTube:
-	  <<: *RuleSet
-	  url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/YouTube.yaml'
-	  path: './RuleSet/YouTube.yaml'
+    <<: *RuleSet
+    url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/YouTube.yaml'
+    path: './RuleSet/YouTube.yaml'
 
   Netflix:
-	  <<: *RuleSet
-	  url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/Netflix.yaml'
-	  path: './RuleSet/Netflix.yaml'
+    <<: *RuleSet
+    url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/Netflix.yaml'
+    path: './RuleSet/Netflix.yaml'
 
   Disney+:
-	  <<: *RuleSet
-	  url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/Disney.yaml'
-	  path: './RuleSet/Disney+.yaml'
+    <<: *RuleSet
+    url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/Disney.yaml'
+    path: './RuleSet/Disney+.yaml'
 
   Spotify:
-	  <<: *RuleSet
-	  url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/Spotify.yaml'
-	  path: './RuleSet/Spotify.yaml'
+    <<: *RuleSet
+    url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/Spotify.yaml'
+    path: './RuleSet/Spotify.yaml'
 
   TikTok:
-	  <<: *RuleSet
-	  url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/TikTok.yaml'
-	  path: './RuleSet/TikTok.yaml'
+    <<: *RuleSet
+    url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/TikTok.yaml'
+    path: './RuleSet/TikTok.yaml'
 
   BiliBili:
-	  <<: *RuleSet
-	  url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/BiliBili.yaml'
-	  path: './RuleSet/BiliBili.yaml'
+    <<: *RuleSet
+    url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/BiliBili.yaml'
+    path: './RuleSet/BiliBili.yaml'
 
   ChinaMedia:
-	  <<: *RuleSet
-	  url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/ChinaMedia.yaml'
-	  path: './RuleSet/ChinaMedia.yaml'
+    <<: *RuleSet
+    url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/ChinaMedia.yaml'
+    path: './RuleSet/ChinaMedia.yaml'
 
   GlobalMedia:
-	  <<: *RuleSet
-	  url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/GlobalMedia.yaml'
-	  path: './RuleSet/GlobalMedia.yaml'
+    <<: *RuleSet
+    url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/GlobalMedia.yaml'
+    path: './RuleSet/GlobalMedia.yaml'
 
   Proxy:
-	  <<: *RuleSet
-	  url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/Proxy.yaml'
-	  path: './RuleSet/Proxy.yaml'
+    <<: *RuleSet
+    url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/Proxy.yaml'
+    path: './RuleSet/Proxy.yaml'
 
   China:
-	  <<: *RuleSet
-	  url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/China.yaml'
-	  path: './RuleSet/China.yaml'
+    <<: *RuleSet
+    url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/China.yaml'
+    path: './RuleSet/China.yaml'
 
   LAN:
-	  <<: *RuleSet
-	  url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/LAN.yaml'
-	  path: './RuleSet/LAN.yaml'
+    <<: *RuleSet
+    url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/LAN.yaml'
+    path: './RuleSet/LAN.yaml'
 
   ChinaCIDR:
-	  <<: *RuleSet
-	  url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/ChinaCIDR.yaml'
-	  path: './RuleSet/ChinaCIDR.yaml'
+    <<: *RuleSet
+    url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/ChinaCIDR.yaml'
+    path: './RuleSet/ChinaCIDR.yaml'
 
 # 分流规则指向
 rules:
