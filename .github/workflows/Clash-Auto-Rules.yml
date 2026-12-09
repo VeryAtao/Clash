@@ -460,6 +460,10 @@ jobs:
           process_rule \
             "https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Clash/WhatsApp.yaml" \
             "Whatsapp.yaml" "阿涛Atao的「Whatsapp」规则"
+            
+          process_rule \
+            "https://raw.githubusercontent.com/Centralmatrix3/Matrix-io/refs/heads/master/Ruleset/Surge/iCloud.list" \
+            "iCloud.yaml" "阿涛Atao的「iCloud」规则"
 
           process_rule \
             "https://ruleset.skk.moe/Clash/ip/lan.txt" \
