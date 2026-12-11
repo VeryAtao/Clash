@@ -1,3 +1,5 @@
+#  花云
+  - DOMAIN-SUFFIX,api-huacloud.com
 # 阿涛Atao的博客
   - DOMAIN-SUFFIX,veryatao.com
 # 沉浸式翻译
