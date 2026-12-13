@@ -1,4 +1,8 @@
 #  Meta AI
+  - DOMAIN-SUFFIX,meta.com
+  - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFIX,museai.com
+  - DOMAIN-SUFFIX,ecto1.ai
   - DOMAIN,ai.developer.meta.com
   - DOMAIN,developer.meta.com
   - DOMAIN,llama.developer.meta.com
