@@ -1,12 +1,16 @@
 # NAME: 阿涛Atao的「AIGC」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Clash
-# UPDATED: 2026.12.13 11:25:09
-# TOTAL: 364
+# UPDATED: 2026.12.13 11:39:07
+# TOTAL: 367
 
 payload:
   # ======= 手动维护规则 ========
   #  Meta AI
+  - DOMAIN-SUFFIX,meta.com
+  - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFIX,museai.com
+  - DOMAIN-SUFFIX,ecto1.ai
   - DOMAIN,ai.developer.meta.com
   - DOMAIN,developer.meta.com
   - DOMAIN,llama.developer.meta.com
@@ -18,7 +22,6 @@ payload:
   - DOMAIN-SUFFIX,meta.ai
   - DOMAIN-SUFFIX,metaaiusercontent.com
   - DOMAIN-SUFFIX,metaaivm.com
-  - DOMAIN-SUFFIX,muse.ai
   - DOMAIN-SUFFIX,vibes.ai
   - DOMAIN-SUFFIX,pages.dev
   # Cursor
