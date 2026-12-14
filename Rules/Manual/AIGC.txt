@@ -1,3 +1,7 @@
+# Claude
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,withpersona.com
+DOMAIN-SUFFIX,yoti.com
 # Meta AI
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,metaaivm.com
