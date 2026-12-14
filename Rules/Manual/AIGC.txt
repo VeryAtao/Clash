@@ -1,4 +1,19 @@
 # Claude
+  - DOMAIN-SUFFIX,claudeusercontent.com
+  - DOMAIN-SUFFIX,claude.app
+  - DOMAIN-SUFFIX,clau.de
+  - DOMAIN-SUFFIX,claude.dev
+  - DOMAIN-SUFFIX,claude.site
+  - DOMAIN-SUFFIX,claudeacademy.com
+  - DOMAIN-SUFFIX,claude.new
+  - DOMAIN-SUFFIX,antspace.dev
+  - DOMAIN-SUFFIX,claudepages.dev
+  - DOMAIN-SUFFIX,claudestudio.com
+  - DOMAIN-SUFFIX,anthropic.auth0.com
+  - DOMAIN-SUFFIX,hcaptcha.com
+  - DOMAIN-SUFFIX,challenges.cloudflare.com
+  - DOMAIN-SUFFIX,withpersona.com
+  - DOMAIN-SUFFIX,yoti.com
 DOMAIN-SUFFIX,hcaptcha.com
 DOMAIN-SUFFIX,withpersona.com
 DOMAIN-SUFFIX,yoti.com
