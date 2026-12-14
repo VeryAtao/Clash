@@ -1,13 +1,25 @@
 # NAME: 阿涛Atao的「AIGC」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Clash
-# UPDATED: 2026.12.14 17:59:00
-# TOTAL: 70
+# UPDATED: 2026.12.14 21:16:36
+# TOTAL: 81
 
 payload:
   # ======= 手动维护规则 ========
   # Claude
+  - DOMAIN-SUFFIX,claudeusercontent.com
+  - DOMAIN-SUFFIX,claude.app
+  - DOMAIN-SUFFIX,clau.de
+  - DOMAIN-SUFFIX,claude.dev
+  - DOMAIN-SUFFIX,claude.site
+  - DOMAIN-SUFFIX,claudeacademy.com
+  - DOMAIN-SUFFIX,claude.new
+  - DOMAIN-SUFFIX,antspace.dev
+  - DOMAIN-SUFFIX,claudepages.dev
+  - DOMAIN-SUFFIX,claudestudio.com
+  - DOMAIN-SUFFIX,anthropic.auth0.com
   - DOMAIN-SUFFIX,hcaptcha.com
+  - DOMAIN-SUFFIX,challenges.cloudflare.com
   - DOMAIN-SUFFIX,withpersona.com
   - DOMAIN-SUFFIX,yoti.com
   # Meta AI
@@ -26,7 +38,6 @@ payload:
   - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,x.ai
   - DOMAIN-SUFFIX,ai.com
-  - DOMAIN-SUFFIX,clau.de
   - DOMAIN-SUFFIX,dify.ai
   - DOMAIN-SUFFIX,meta.ai
   - DOMAIN-SUFFIX,poe.com
