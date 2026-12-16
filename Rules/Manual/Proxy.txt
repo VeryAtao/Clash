@@ -1,3 +1,5 @@
+# 大佬论坛
+- DOMAIN-SUFFIX,dalao.net
 # SNBFORUMS
   - DOMAIN-SUFFIX,snbforums.com
 # Asuswrt‑Merlin
