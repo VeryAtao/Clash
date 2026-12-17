@@ -1,11 +1,13 @@
 # NAME: 阿涛Atao的「Proxy」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Clash
-# UPDATED: 2026.12.16 17:50:25
-# TOTAL: 27329
+# UPDATED: 2026.12.17 10:23:41
+# TOTAL: 27330
 
 payload:
   # ======= 手动维护规则 ========
+  # 大佬论坛
+  - DOMAIN-SUFFIX,dalao.net
   # SNBFORUMS
   - DOMAIN-SUFFIX,snbforums.com
   # Asuswrt‑Merlin
