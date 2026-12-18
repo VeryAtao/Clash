@@ -1,61 +1,64 @@
-// Clash Verge Rev 扩展脚本 / Clash Party JavaScript 覆写
-// 链路：本机 -> 🇭🇰 香港节点 -> 🏠住宅出口-勿选 (socks5) -> 目标站点
-// 展示：在「🇺🇸 美国节点」代理组中显示
-
 const SOCKS5_PROXY = {
-  name: "链式代理",// 代理名称
-  server: "",// 服务器地址
-  port: ,// 端口号
-  username: "",// 用户名
-  password: "",// 密码
-  relayGroup: "🇭🇰 香港节点",// 前置代理
-  targetGroup: "🇺🇸 美国节点",// 代理组
+  name: "链式代理",
+  server: "",  / 服务器 IP 地址
+  port: ,      / 端口号
+  username: "",/ 用户名
+  password: "",/ 密码
+  relayGroup: "🇭🇰 香港节点",
+  targetGroup: "🇺🇸 美国节点"
 };
 
 function appendExcludeFilter(existing, nameToExclude) {
   if (!existing) return nameToExclude;
-  const parts = String(existing).split("|").map((s) => s.trim()).filter(Boolean);
-  if (!parts.includes(nameToExclude)) {
-	parts.push(nameToExclude);
+  var parts = String(existing).split("|");
+  var out = [];
+  for (var i = 0; i < parts.length; i++) {
+    var s = parts[i].replace(/^\s+|\s+$/g, "");
+    if (s && out.indexOf(s) === -1) out.push(s);
   }
-  return parts.join("|");
+  if (out.indexOf(nameToExclude) === -1) out.push(nameToExclude);
+  return out.join("|");
 }
 
-function main(config, profileName) {
-  config.proxies = config.proxies || [];
-  config["proxy-groups"] = config["proxy-groups"] || [];
+function main(config) {
+  if (!config.proxies) config.proxies = [];
+  if (!config["proxy-groups"]) config["proxy-groups"] = [];
 
-  const groups = config["proxy-groups"];
-  const { name, server, port, username, password, relayGroup, targetGroup } = SOCKS5_PROXY;
+  var groups = config["proxy-groups"];
+  var pCfg = SOCKS5_PROXY;
 
-  // 1. 避免自动收节点的代理组把该出口节点吸进去，防止回环
-  for (const g of groups) {
-	if (g.name === targetGroup) continue;
-	if (g["include-all"] || g["include-all-proxies"]) {
-	  g["exclude-filter"] = appendExcludeFilter(g["exclude-filter"], name);
-	}
+  for (var i = 0; i < groups.length; i++) {
+    var g = groups[i];
+    if (g.name === pCfg.targetGroup) continue;
+    if (g["include-all"] || g["include-all-proxies"]) {
+      g["exclude-filter"] = appendExcludeFilter(g["exclude-filter"], pCfg.name);
+    }
   }
 
-  // 2. 写入或替换 socks5 节点，指定 dialer-proxy 为香港节点组
-  config.proxies = config.proxies.filter((p) => p.name !== name);
-  config.proxies.push({
-	name,
-	type: "socks5",
-	server,
-	port: Number(port),
-	username,
-	password,
-	udp: true,
-	"dialer-proxy": relayGroup,
+  var filtered = [];
+  for (var j = 0; j < config.proxies.length; j++) {
+    if (config.proxies[j].name !== pCfg.name) filtered.push(config.proxies[j]);
+  }
+  filtered.push({
+    name: pCfg.name,
+    type: "socks5",
+    server: pCfg.server,
+    port: Number(pCfg.port),
+    username: pCfg.username,
+    password: pCfg.password,
+    udp: true,
+    "dialer-proxy": pCfg.relayGroup
   });
+  config.proxies = filtered;
 
-  // 3. 加入「🇺🇸 美国节点」代理组显示
-  const usGroup = groups.find((g) => g.name === targetGroup);
-  if (usGroup) {
-	usGroup.proxies = usGroup.proxies || [];
-	if (!usGroup.proxies.includes(name)) {
-	  usGroup.proxies.unshift(name);
-	}
+  for (var k = 0; k < groups.length; k++) {
+    if (groups[k].name === pCfg.targetGroup) {
+      if (!groups[k].proxies) groups[k].proxies = [];
+      if (groups[k].proxies.indexOf(pCfg.name) === -1) {
+        groups[k].proxies.unshift(pCfg.name);
+      }
+      break;
+    }
   }
 
   return config;
