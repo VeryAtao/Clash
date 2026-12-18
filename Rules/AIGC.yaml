@@ -1,8 +1,8 @@
 # NAME: 阿涛Atao的「AIGC」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Clash
-# UPDATED: 2026.12.17 10:23:41
-# TOTAL: 81
+# UPDATED: 2026.12.18 09:29:40
+# TOTAL: 80
 
 payload:
   # ======= 手动维护规则 ========
@@ -34,7 +34,6 @@ payload:
   - DOMAIN-SUFFIX,cursor.com
   - DOMAIN-SUFFIX,cursor.sh
   # ======= 上游同步规则 ========
-  - DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,x.ai
   - DOMAIN-SUFFIX,ai.com
@@ -90,5 +89,5 @@ payload:
   - DOMAIN-SUFFIX,generativelanguage.googleapis.com
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
   - DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
-  - DOMAIN-KEYWORD,openai
   - DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com
+  - DOMAIN-KEYWORD,openai

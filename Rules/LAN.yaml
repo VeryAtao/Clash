@@ -1,12 +1,11 @@
 # NAME: 阿涛Atao的「LAN」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Clash
-# UPDATED: 2026.12.17 10:23:41
-# TOTAL: 12
+# UPDATED: 2026.12.18 09:29:40
+# TOTAL: 11
 
 payload:
   # ======= 上游同步规则 ========
-  - DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - IP-CIDR,0.0.0.0/8
   - IP-CIDR,10.0.0.0/8
   - IP-CIDR,100.64.0.0/10
