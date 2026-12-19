@@ -1,5 +1,5 @@
 <a href="https://veryatao.com"><img src="https://img.shields.io/badge/我的博客-26A5E4.svg?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Channel"></a>
-<a href="https://t.me/RabbitSpec"><img src="https://img.shields.io/badge/Telegram-我的频道-26A5E4.svg?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Channel"></a>
+<a href="https://t.me/ATAOFAN"><img src="https://img.shields.io/badge/Telegram-我的群聊-26A5E4.svg?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Channel"></a>
 <h1 align="center">Clash 自用配置文件</h1>
 
 <h4 align="center">干净、省心、不靠在线订阅转换器的 Mihomo 自用配置</h4>
