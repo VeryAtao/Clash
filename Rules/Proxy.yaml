@@ -1,8 +1,8 @@
 # NAME: 阿涛Atao的「Proxy」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Clash
-# UPDATED: 2026.12.18 09:29:40
-# TOTAL: 26864
+# UPDATED: 2026.12.19 09:16:48
+# TOTAL: 26865
 
 payload:
   # ======= 手动维护规则 ========
@@ -13288,6 +13288,7 @@ payload:
   - DOMAIN-SUFFIX,itnel.com
   - DOMAIN-SUFFIX,itools.info
   - DOMAIN-SUFFIX,itripto.com
+  - DOMAIN-SUFFIX,itsacg.com
   - DOMAIN-SUFFIX,itsbetterwhenyouwinit.com
   - DOMAIN-SUFFIX,itsfuck.com
   - DOMAIN-SUFFIX,itshidden.com
