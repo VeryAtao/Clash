@@ -1,34 +1,34 @@
 # NAME: 阿涛Atao的「China」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Clash
-# UPDATED: 2026.12.22 11:20:23
+# UPDATED: 2026.12.22 21:49:28
 # TOTAL: 108216
 
 payload:
   # ======= 手动维护规则 ========
   #  花云
-  - DOMAIN-SUFFIX,api-huacloud.com
+  - 'api-huacloud.com
   # 阿涛Atao的博客
-  - DOMAIN-SUFFIX,veryatao.com
-  # 沉浸式翻译
-  - DOMAIN-SUFFIX,immersivetranslate.com
-  # 小佩宠物
-  - DOMAIN-SUFFIX,petkit.com
-  - DOMAIN-SUFFIX,petkit.cn
-  - DOMAIN-SUFFIX,rtesvc.com
-  # ASUS
-  - DOMAIN-SUFFIX,asus.com
-  # 1Password
-  - DOMAIN-SUFFIX,agilebits.com
-  - DOMAIN-SUFFIX,1password.com
-  - DOMAIN-SUFFIX,1passwordusercontent.com
-  # 圆刚采集卡
-  - DOMAIN-SUFFIX,avermedia.com
-  # 鹅鸭杀
-  - DOMAIN,cdp.cloud.unity3d.com
-  - DOMAIN,config.uca.cloud.unity3d.com
-  # 猫点饭
-  - DOMAIN,umami.mao.fan
+  - 'veryatao.com
+    # 沉浸式翻译
+  - 'immersivetranslate.com'
+    # 小佩宠物
+  - 'petkit.com'
+  - 'petkit.cn'
+  - 'rtesvc.com'
+    # ASUS
+  - 'asus.com'
+    # 1Password
+  - 'agilebits.com'
+  - '1password.com'
+  - '1passwordusercontent.com'
+    # 圆刚采集卡
+  - 'avermedia.com'
+    # 鹅鸭杀
+  - 'cdp.cloud.unity3d.com'
+  - 'config.uca.cloud.unity3d.com'
+    # 猫点饭
+  - 'umami.mao.fan'
   # ======= 上游同步规则 ========
   - 'account-cn.alibabacloud.com'
   - 'ads3-normal-hl.zijieapi.com'
