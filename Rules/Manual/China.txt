@@ -1,7 +1,7 @@
 #  花云
   - 'api-huacloud.com'
 # 阿涛Atao的博客
-  - 'veryatao.com'
+  - '+.veryatao.com'
   # 沉浸式翻译
   - 'immersivetranslate.com'
   # 小佩宠物
