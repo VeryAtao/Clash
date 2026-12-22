@@ -284,7 +284,7 @@ rule-providers:
     path: './RuleSet/Proxy.yaml'
 
   China:
-    <<: *RuleSet
+    <<: *Domain
     url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/China.yaml'
     path: './RuleSet/China.yaml'
 
@@ -294,7 +294,7 @@ rule-providers:
     path: './RuleSet/LAN.yaml'
 
   ChinaCIDR:
-    <<: *RuleSet
+    <<: *IPCIDR
     url: 'https://raw.githubusercontent.com/VeryAtao/Clash/refs/heads/main/Rules/ChinaCIDR.yaml'
     path: './RuleSet/ChinaCIDR.yaml'
 
