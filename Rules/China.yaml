@@ -1,7 +1,7 @@
 # NAME: 阿涛Atao的「China」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Clash
-# UPDATED: 2026.12.22 22:35:46
+# UPDATED: 2026.12.22 22:41:10
 # TOTAL: 108216
 
 payload:
@@ -9,7 +9,7 @@ payload:
   #  花云
   - 'api-huacloud.com'
   # 阿涛Atao的博客
-  - 'veryatao.com'
+  - '+.veryatao.com'
     # 沉浸式翻译
   - 'immersivetranslate.com'
     # 小佩宠物
