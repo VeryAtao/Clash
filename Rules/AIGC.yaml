@@ -1,8 +1,8 @@
 # NAME: 阿涛Atao的「AIGC」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Clash
-# UPDATED: 2026.12.23 10:18:33
-# TOTAL: 80
+# UPDATED: 2026.12.24 10:37:14
+# TOTAL: 81
 
 payload:
   # ======= 手动维护规则 ========
@@ -84,6 +84,7 @@ payload:
   - DOMAIN,bridge.claudeusercontent.com
   - DOMAIN,server.self-serve.windsurf.com
   - DOMAIN,robinfrontend-pa.googleapis.com
+  - DOMAIN,geminiweb-pa.clients6.google.com
   - DOMAIN,alkalicore-pa.clients6.google.com
   - DOMAIN,daily-cloudcode-pa.googleapis.com
   - DOMAIN-SUFFIX,generativelanguage.googleapis.com
