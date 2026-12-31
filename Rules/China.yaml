@@ -1,11 +1,12 @@
 # NAME: 阿涛Atao的「China」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Clash
-# UPDATED: 2026.12.30 10:41:11
-# TOTAL: 108578
+# UPDATED: 2026.12.31 10:40:37
+# TOTAL: 108579
 
 payload:
   # ======= 手动维护规则 ========
+  - '+.bestemby.com'
   #  花云
   - 'api-huacloud.com'
   # 阿涛Atao的博客
