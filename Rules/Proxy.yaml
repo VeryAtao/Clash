@@ -1,8 +1,8 @@
 # NAME: 阿涛Atao的「Proxy」规则
 # AUTHOR: VeryAtao
 # REPO: https://github.com/VeryAtao/Clash
-# UPDATED: 2026.12.31 10:40:37
-# TOTAL: 27075
+# UPDATED: 2027.01.01 10:43:51
+# TOTAL: 27076
 
 payload:
   # ======= 手动维护规则 ========
@@ -23360,6 +23360,7 @@ payload:
   - DOMAIN-SUFFIX,tsundora.com
   - DOMAIN-SUFFIX,tsuradou.noonvob.com
   - DOMAIN-SUFFIX,tsyum.com
+  - DOMAIN-SUFFIX,tt.ru
   - DOMAIN-SUFFIX,tt1069.com
   - DOMAIN-SUFFIX,ttcdn-us.com
   - DOMAIN-SUFFIX,ttl.com.tw
